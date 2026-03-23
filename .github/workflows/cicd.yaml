@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
 jobs:
   common:
-    uses: joindevops-actions/reusable-workflows/.github/workflows/common.yaml@main
+    uses: raheemdevops-actions/reusable-workflows/.github/workflows/common.yaml@main
     with:
       project: roboshop
       component: catalogue
